@@ -2,11 +2,15 @@
 
 浏览器第一人称感染游戏。1 名玩家和 11 名 AI 在三层沙漠遗迹展开攻防，随机 3 席成为初始感染者。阵营转换后继续操作同一角色。
 
-**v1.0.0 RC1** · [下载本分支单文件](https://raw.githubusercontent.com/jifeng-2025/shenghua-mocheng/release/dust-city-1.0.0-rc1/index.html) · [在线稳定版](https://jifeng-2025.github.io/shenghua-mocheng/)
+**v1.0.0 RC2** · [下载本分支单文件](https://raw.githubusercontent.com/jifeng-2025/shenghua-mocheng/release/dust-city-1.0.0-rc1/index.html) · [在线稳定版](https://jifeng-2025.github.io/shenghua-mocheng/)
 
 ![候选版实景菜单](docs/city-rc1.jpg)
 
-## 候选版改动
+## RC2 · 感染者倒地和复活
+
+修复同一感染者复活后再次被击倒时可能僵立的问题。新增第一视角倒地、起身、复活进度、近身危险和连续击倒提示。[验证记录](docs/RC2.md)
+
+## RC1 · 场景和攻防
 
 - 三层遗迹增加城墙、远山和街区轮廓，动态旗帜和扬尘标示风向。开局雷达显示十条楼梯、朝向和补给位置。
 - 人类 Bot 轮换高地、分开站位并分段射击，感染者尝试侧切和分路接近。角色在奔跑、急转、异变和受击时改变重心。
@@ -36,7 +40,7 @@
 
 ## 运行与验证
 
-将本分支的 index.html 保存到本地，使用桌面 Chrome 直接打开。运行代码与资源内嵌，支持离线启动。开发工程的 58 项自动测试通过，Chrome 实测覆盖双阵营、异变、补给破甲、击倒复活、结算与重开。
+将本分支的 index.html 保存到本地，使用桌面 Chrome 直接打开。运行代码与资源内嵌，支持离线启动。开发工程的 59 项自动测试通过，Chrome 实测覆盖双阵营、异变、补给破甲、击倒复活、结算与重开。
 
 ## 来源与许可
 
